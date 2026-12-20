@@ -1,0 +1,26 @@
+body{
+    transition:all 0.5s ease-in-out;
+    font-family:Brush Script MT,Verdana, Geneva, Tahoma, sans-serif;
+    margin:20px;
+}
+.img{
+    width:150px;
+    border-radius:100%;
+}
+.card{
+    margin:0 auto;
+    background:#1d3557;
+    width:400px;
+    display:flex;
+    justify-content:center;
+    text-align:center;
+    justify-content:space-around;
+    padding:20px;
+    border-bottom:10px solid #457b9d;
+    border-radius:20px;
+    border-right:10px solid #e63946;
+}
+.text{
+    color:#e0fbfc;
+    text-align:center;
+}

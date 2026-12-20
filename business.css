@@ -1,0 +1,61 @@
+body {
+    
+    font-family: Brush Script MT, Verdana, Geneva, Tahoma, sans-serif;
+    margin: 20px;
+}
+
+.img {
+    width: 150px;
+    border-radius: 100%;
+    transition: transform 0.4s ease;
+}
+
+.card {
+    margin: 0 auto;
+    background: #1d3557;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 10px solid #457b9d;
+    border-radius: 20px;
+    border-right: 10px solid #e63946;
+
+    /* 1. Shadow: Soft dark shadow behind the card */
+    box-shadow: 0 10px 20px rgba(29, 53, 87, 0.35);
+
+    /* 3. Animation: Smooth transition for hover + entrance slide-in */
+    transition: all 0.4s ease-in-out;
+    animation: slideUp 0.8s ease-out;
+}
+
+/* 2. Hover Effect: Lifts card, swaps border colors, and adds a red glow */
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-bottom-color: #e63946;
+    border-right-color: #457b9d;
+    box-shadow: 0 16px 30px rgba(230, 57, 70, 0.4);
+}
+
+/* Bonus Hover on Profile Picture: Slight zoom and tilt */
+.card:hover .img {
+    transform: scale(1.08) rotate(3deg);
+}
+
+.text {
+    color: #e0fbfc;
+    text-align: center;
+}
+
+/* Keyframe Animation: Card smoothly fades and slides up when the page loads */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
