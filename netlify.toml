@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static HTML/CSS site: no framework, no package manager, no build step.
+[build]
+  publish = "."
+  command = ""
+
+# The page is business-card.html (there is no index.html), so serve it at the root URL.
+[[redirects]]
+  from = "/"
+  to = "/business-card.html"
+  status = 200
