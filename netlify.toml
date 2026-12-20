@@ -1,0 +1,12 @@
+# Plain static site (HTML + CSS + image) with no framework or package manager,
+# so there is no build step: the repository root is published as-is.
+[build]
+  publish = "."
+  command = ""
+
+# The page is business-card.html and there is no index.html, so serve it at the
+# site root instead of returning a 404.
+[[redirects]]
+  from = "/"
+  to = "/business-card.html"
+  status = 200
